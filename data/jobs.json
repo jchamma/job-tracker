@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T15:56:07.877903+00:00",
+  "lastUpdated": "2026-11-29T15:58:16.887627+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1738,8 +1738,8 @@
       "url": "https://il.linkedin.com/jobs/view/staff-growth-product-manager-at-lemonade-4444418733",
       "publishDate": "2026-08-14",
       "discoveredDate": "2026-08-16",
-      "closingDate": "2026-11-26",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2061,8 +2061,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-waze-at-google-4486055779",
       "publishDate": "2026-11-03",
       "discoveredDate": "2026-11-04",
-      "closingDate": "2026-11-28",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2194,8 +2194,27 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-filestore-google-cloud-at-google-4495314034",
       "publishDate": "2026-11-27",
       "discoveredDate": "2026-11-27",
-      "closingDate": "2026-11-28",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
+    },
+    {
+      "id": "jfrog-li-4495611279",
+      "company": "JFrog",
+      "title": "Director of Product Management, AI Security",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
+      "publishDate": "2026-11-29",
+      "discoveredDate": "2026-11-29",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
