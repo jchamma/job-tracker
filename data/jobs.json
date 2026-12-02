@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:54:08.890225+00:00",
+  "lastUpdated": "2026-12-02T03:53:15.360611+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2061,8 +2061,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-waze-at-google-4486055779",
       "publishDate": "2026-11-03",
       "discoveredDate": "2026-11-04",
-      "closingDate": "2026-11-30",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
