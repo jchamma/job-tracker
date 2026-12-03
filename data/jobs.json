@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:53:15.360611+00:00",
+  "lastUpdated": "2026-12-03T08:37:03.247741+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1947,8 +1947,8 @@
       "url": "https://il.linkedin.com/jobs/view/vp-product-at-papaya-4474138999",
       "publishDate": "2026-10-01",
       "discoveredDate": "2026-10-02",
-      "closingDate": "2026-11-30",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2213,8 +2213,27 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
       "publishDate": "2026-11-29",
       "discoveredDate": "2026-11-29",
-      "closingDate": "2026-11-30",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
+    },
+    {
+      "id": "jfrog-li-4496921657",
+      "company": "JFrog",
+      "title": "Senior Product Manager - Business Applications",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "url": "https://il.linkedin.com/jobs/view/senior-product-manager-business-applications-at-jfrog-4496921657",
+      "publishDate": "2026-12-02",
+      "discoveredDate": "2026-12-03",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2228,7 +2247,6 @@
   "fetchErrors": [
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Lead Product Manager': HTTP 429 (blocked)",
     "Melio: 0 jobs returned (fetch likely failed, not closing)",
