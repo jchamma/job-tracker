@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:37:23.606127+00:00",
+  "lastUpdated": "2026-12-05T16:03:07.642167+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2099,8 +2099,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-run-ai-dsx-os-at-nvidia-4486335719",
       "publishDate": "2026-11-04",
       "discoveredDate": "2026-11-04",
-      "closingDate": "2026-12-04",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2213,8 +2213,8 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
       "publishDate": "2026-11-29",
       "discoveredDate": "2026-11-29",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-05",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2245,7 +2245,6 @@
     }
   ],
   "fetchErrors": [
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
