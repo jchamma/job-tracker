@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:05:42.137637+00:00",
+  "lastUpdated": "2026-12-07T20:27:39.526702+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1947,8 +1947,8 @@
       "url": "https://il.linkedin.com/jobs/view/vp-product-at-papaya-4474138999",
       "publishDate": "2026-10-01",
       "discoveredDate": "2026-10-02",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-07",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2099,8 +2099,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-run-ai-dsx-os-at-nvidia-4486335719",
       "publishDate": "2026-11-04",
       "discoveredDate": "2026-11-04",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-07",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2194,8 +2194,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-filestore-google-cloud-at-google-4495314034",
       "publishDate": "2026-11-27",
       "discoveredDate": "2026-11-27",
-      "closingDate": "2026-12-06",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2234,6 +2234,44 @@
       "discoveredDate": "2026-12-03",
       "closingDate": "2026-12-04",
       "status": "closed",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
+    },
+    {
+      "id": "microsoft-li-4499285115",
+      "company": "Microsoft",
+      "title": "Group Product Manager - Identity Security",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/group-product-manager-identity-security-at-microsoft-4499285115",
+      "publishDate": "2026-12-07",
+      "discoveredDate": "2026-12-07",
+      "closingDate": null,
+      "status": "open",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
+    },
+    {
+      "id": "microsoft-li-4499279258",
+      "company": "Microsoft",
+      "title": "Group Product Manager - Security for AI",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/group-product-manager-security-for-ai-at-microsoft-4499279258",
+      "publishDate": "2026-12-07",
+      "discoveredDate": "2026-12-07",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
