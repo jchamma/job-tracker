@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:27:39.526702+00:00",
+  "lastUpdated": "2026-12-08T19:16:01.309219+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1947,8 +1947,8 @@
       "url": "https://il.linkedin.com/jobs/view/vp-product-at-papaya-4474138999",
       "publishDate": "2026-10-01",
       "discoveredDate": "2026-10-02",
-      "closingDate": "2026-12-07",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2099,8 +2099,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-run-ai-dsx-os-at-nvidia-4486335719",
       "publishDate": "2026-11-04",
       "discoveredDate": "2026-11-04",
-      "closingDate": "2026-12-07",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2213,8 +2213,8 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
       "publishDate": "2026-11-29",
       "discoveredDate": "2026-11-29",
-      "closingDate": "2026-12-05",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2280,12 +2280,30 @@
         "other": ""
       },
       "rawDescription": ""
+    },
+    {
+      "id": "jfrog-li-4497308012",
+      "company": "JFrog",
+      "title": "Director of Product Management - Business Applications",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "url": "https://il.linkedin.com/jobs/view/director-of-product-management-business-applications-at-jfrog-4497308012",
+      "publishDate": "2026-12-03",
+      "discoveredDate": "2026-12-08",
+      "closingDate": null,
+      "status": "open",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
     }
   ],
   "fetchErrors": [
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Lead Product Manager': HTTP 429 (blocked)",
