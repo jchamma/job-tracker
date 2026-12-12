@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:42:51.019243+00:00",
+  "lastUpdated": "2026-12-12T00:06:03.046001+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2213,8 +2213,8 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
       "publishDate": "2026-11-29",
       "discoveredDate": "2026-11-29",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-12",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2289,8 +2289,8 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-business-applications-at-jfrog-4497308012",
       "publishDate": "2026-12-03",
       "discoveredDate": "2026-12-08",
-      "closingDate": "2026-12-09",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
