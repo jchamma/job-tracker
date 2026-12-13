@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T22:53:06.182833+00:00",
+  "lastUpdated": "2026-12-13T22:30:44.836077+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1738,8 +1738,8 @@
       "url": "https://il.linkedin.com/jobs/view/staff-growth-product-manager-at-lemonade-4444418733",
       "publishDate": "2026-08-14",
       "discoveredDate": "2026-08-16",
-      "closingDate": "2026-11-30",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -1985,8 +1985,8 @@
       "url": "https://www.riskified.com/careers/job-description/?gh_jid=8905019002",
       "publishDate": "2026-10-21",
       "discoveredDate": "2026-10-22",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-13",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2099,8 +2099,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-run-ai-dsx-os-at-nvidia-4486335719",
       "publishDate": "2026-11-04",
       "discoveredDate": "2026-11-04",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-13",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2251,8 +2251,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-identity-security-at-microsoft-4499285115",
       "publishDate": "2026-12-07",
       "discoveredDate": "2026-12-07",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-13",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2303,7 +2303,6 @@
   ],
   "fetchErrors": [
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
