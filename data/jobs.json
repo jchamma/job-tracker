@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:06:09.820207+00:00",
+  "lastUpdated": "2026-12-16T02:45:51.550301+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -1947,8 +1947,8 @@
       "url": "https://il.linkedin.com/jobs/view/vp-product-at-papaya-4474138999",
       "publishDate": "2026-10-01",
       "discoveredDate": "2026-10-02",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-16",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2194,8 +2194,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-filestore-google-cloud-at-google-4495314034",
       "publishDate": "2026-11-27",
       "discoveredDate": "2026-11-27",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-16",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2213,8 +2213,8 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-ai-security-at-jfrog-4495611279",
       "publishDate": "2026-11-29",
       "discoveredDate": "2026-11-29",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-16",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2289,6 +2289,25 @@
       "url": "https://il.linkedin.com/jobs/view/director-of-product-management-business-applications-at-jfrog-4497308012",
       "publishDate": "2026-12-03",
       "discoveredDate": "2026-12-08",
+      "closingDate": "2026-12-16",
+      "status": "closed",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
+    },
+    {
+      "id": "appsflyer-li-4501260033",
+      "company": "AppsFlyer",
+      "title": "Senior Product Manager",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-appsflyer-4501260033",
+      "publishDate": "2026-12-14",
+      "discoveredDate": "2026-12-16",
       "closingDate": null,
       "status": "open",
       "details": {
@@ -2302,9 +2321,10 @@
     }
   ],
   "fetchErrors": [
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Lead Product Manager': HTTP 429 (blocked)",
     "Melio: 0 jobs returned (fetch likely failed, not closing)",
     "HoneyBook: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/honeybook/jobs?content=true"
