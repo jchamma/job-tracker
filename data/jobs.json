@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T13:56:32.059082+00:00",
+  "lastUpdated": "2026-12-18T13:35:07.935712+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2337,10 +2337,28 @@
         "other": ""
       },
       "rawDescription": ""
+    },
+    {
+      "id": "microsoft-li-4503711701",
+      "company": "Microsoft",
+      "title": "Senior Product Manager - Excel AI",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/senior-product-manager-excel-ai-at-microsoft-4503711701",
+      "publishDate": "2026-12-17",
+      "discoveredDate": "2026-12-18",
+      "closingDate": null,
+      "status": "open",
+      "details": {
+        "companyDetails": "",
+        "productDetails": "",
+        "jobDescription": "",
+        "requirements": "",
+        "other": ""
+      },
+      "rawDescription": ""
     }
   ],
   "fetchErrors": [
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
