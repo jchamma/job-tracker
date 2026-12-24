@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T14:36:38.615398+00:00",
+  "lastUpdated": "2026-12-24T14:36:22.864504+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2042,8 +2042,8 @@
       "url": "https://job-boards.greenhouse.io/forter/jobs/8878373002",
       "publishDate": "2026-11-01",
       "discoveredDate": "2026-11-02",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2099,8 +2099,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-run-ai-dsx-os-at-nvidia-4486335719",
       "publishDate": "2026-11-04",
       "discoveredDate": "2026-11-04",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2251,8 +2251,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-identity-security-at-microsoft-4499285115",
       "publishDate": "2026-12-07",
       "discoveredDate": "2026-12-07",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2270,8 +2270,8 @@
       "url": "https://il.linkedin.com/jobs/view/group-product-manager-security-for-ai-at-microsoft-4499279258",
       "publishDate": "2026-12-07",
       "discoveredDate": "2026-12-07",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2308,8 +2308,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-appsflyer-4501260033",
       "publishDate": "2026-12-14",
       "discoveredDate": "2026-12-16",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2327,8 +2327,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-papaya-4503046829",
       "publishDate": "2026-12-16",
       "discoveredDate": "2026-12-16",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2346,8 +2346,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-excel-ai-at-microsoft-4503711701",
       "publishDate": "2026-12-17",
       "discoveredDate": "2026-12-18",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-24",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2378,8 +2378,11 @@
     }
   ],
   "fetchErrors": [
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'VP Product': HTTP 429 (blocked)",
+    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Head of Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Lead Product Manager': HTTP 429 (blocked)",
     "Melio: 0 jobs returned (fetch likely failed, not closing)",
     "HoneyBook: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/honeybook/jobs?content=true"
   ]
