@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T14:10:21.860161+00:00",
+  "lastUpdated": "2026-12-28T17:27:31.422792+00:00",
   "jobs": [
     {
       "id": "forter-8524208002",
@@ -2308,8 +2308,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-appsflyer-4501260033",
       "publishDate": "2026-12-14",
       "discoveredDate": "2026-12-16",
-      "closingDate": "2026-12-27",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2327,8 +2327,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-papaya-4503046829",
       "publishDate": "2026-12-16",
       "discoveredDate": "2026-12-16",
-      "closingDate": "2026-12-27",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2346,8 +2346,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-excel-ai-at-microsoft-4503711701",
       "publishDate": "2026-12-17",
       "discoveredDate": "2026-12-18",
-      "closingDate": "2026-12-24",
-      "status": "closed",
+      "closingDate": null,
+      "status": "open",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2384,8 +2384,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-product-manager-core-platform-at-monday-com-4506185602",
       "publishDate": "2026-12-24",
       "discoveredDate": "2026-12-25",
-      "closingDate": null,
-      "status": "open",
+      "closingDate": "2026-12-28",
+      "status": "closed",
       "details": {
         "companyDetails": "",
         "productDetails": "",
@@ -2397,10 +2397,7 @@
     }
   ],
   "fetchErrors": [
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Senior Product Manager': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Director Product': HTTP 429 (blocked)",
     "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Group Product Manager': HTTP 429 (blocked)",
-    "LinkedIn https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search 'Lead Product Manager': HTTP 429 (blocked)",
     "Melio: 0 jobs returned (fetch likely failed, not closing)",
     "HoneyBook: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/honeybook/jobs?content=true"
   ]
